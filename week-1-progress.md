@@ -11,7 +11,7 @@
 
 ## In Progress / Next
 - [ ] Docker Hub account with school email
-- [ ] Development environment setup (#1)
+- [x] Development environment setup (#1)
 - [ ] Initial README.md (#4)
 - [ ] start.sh / stop.sh skeletons (#5)
 - [ ] Dockerfile skeleton (#6)
